@@ -1,6 +1,6 @@
-# Heehe Blogs
+# My Blog
 
-**Heehe Blogs** is a simple blog website developed using **React.js** and powered by **Vite**. It is a user and admin-based web application.
+**Heehe Blogs** is a simple blog website developed using **React.js** and made with **Vite**. It is a user and admin-based web application.
 
 - **Admin** can add and edit blog posts written in **Markdown** format.
 - **Users** can view and like blog posts.
@@ -46,7 +46,7 @@ start the dev mode by executing this command:
 npm run dev
 ```
 
-then visit the url `http://localhost:5173`, Hoooot module replacement heheeheheh
+then visit the url appears in the terminal.
 
 ## To build this project:
 
